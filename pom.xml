@@ -212,7 +212,7 @@
     <localstack-utils.version>0.2.23</localstack-utils.version>
     <checker-qual.version>4.2.2</checker-qual.version>
     <groovy.version>3.0.25</groovy.version>
-    <xml-apis.version>2.0.2</xml-apis.version>
+    <xml-apis.version>1.0.b2</xml-apis.version>
     <roaring-bitmap.version>1.6.20</roaring-bitmap.version>
     <prometheus.jmx-exporter.version>1.6.0</prometheus.jmx-exporter.version>
     <prometheus.metrics.version>1.8.0</prometheus.metrics.version>
