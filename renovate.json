@@ -1,4 +1,4 @@
 {
   "extends": ["config:recommended"],
-  "baseBranchPatterns": ["renovate-test"]
+  "baseBranchPatterns": ["test-ren"]
 }
